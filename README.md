@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">Be the reason a stray cat believes the world isn't entirely cruel...</br></p>
-<p align="center"><img src="https://img.shields.io/badge/Profile%20Views-789-ff69b4?style=flat" alt="Profile Views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=FakeBrine&label=Profile+Views&color=ff69b4&style=flat" alt="Profile Views" width="110" /></p>
 <p align="center"><a href="mailto:jihad.jinnurine@gmail.com"><img src="./assets/links/email.svg" alt="jihad.jinnurine@gmail.com" height="28"></a> <a href="https://www.facebook.com/kj.brine"><img src="./assets/links/facebook.svg" alt="Facebook" height="28"></a> <a href="https://www.instagram.com/_kjbrine_/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.youtube.com/@KJ_BriNE"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a> <a href="https://discord.gg/eB93N58QNt"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://www.linkedin.com/in/kazi-jinnurine-jihad/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
 ## About Me 
