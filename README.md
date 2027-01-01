@@ -56,7 +56,7 @@ Driven by curiosity and an unconventional mindset, I enjoy challenging ideas, ex
   <sub>C · ★ 1</sub>
 - `MSN-03` **[Esports-Tournament-Management-System](https://github.com/FakeBrine/Esports-Tournament-Management-System)**  
   <sub>HTML</sub>
-- `MSN-04` **[Mad-Libs-Word-Game-by-Java](https://github.com/FakeBrine/Mad-Libs-Word-Game-by-Java)**  
+- `MSN-04` **[Hammershot-Games-Website](https://github.com/FakeBrine/Hammershot-Games)**  
   <sub>Java</sub>
 
 <p align="center">
